@@ -1,8 +1,8 @@
-# PulseMeter
+# 桌面监控台（PulseMeter）
 
-一个可以锁定在屏幕角落的 Windows 性能监控小窗。锁定时，除 AI 页的「刷新额度」和三个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
+在一个 Windows 桌面小窗里查看 CPU、GPU 和应用资源占用，按需查询 AI 额度、查看任务或打开常用程序。锁定时，除 AI 页的「刷新额度」和三个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
 
-**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.2.1/PulseMeter-1.2.1-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.2.1/PulseMeter-1.2.1-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.2.2/PulseMeter-1.2.2-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.2.2/PulseMeter-1.2.2-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
 
 | 硬件总览 | 隐私设置 |
 |:---:|:---:|
@@ -12,7 +12,7 @@
 
 ## 开始使用
 
-适用于 Windows 10 / 11 x64 和 .NET Framework 4.8。在 Windows 11 x64 上测试。安装版会为当前用户创建桌面和开始菜单快捷方式，免安装版解压后运行 `PulseMeter.exe`。两个版本任选一个即可。此版本未进行代码签名，Windows 可能提示未知发布者。
+适用于 Windows 10 / 11 x64 和 .NET Framework 4.8。在 Windows 11 x64 上测试。安装版会为当前用户创建名为「桌面监控台」的桌面和开始菜单快捷方式，免安装版解压后运行 `PulseMeter.exe`。两个版本任选一个即可。此版本未进行代码签名，Windows 可能提示未知发布者。
 
 | 想做什么 | 操作 |
 |---|---|
