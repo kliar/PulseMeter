@@ -1,2 +1,40 @@
 # PulseMeter
-Windows 桌面性能监控小窗 · CPU / GPU 温度、应用占用、AI 额度与任务状态
+
+一个可以锁定在屏幕角落的 Windows 性能监控小窗。锁定时，鼠标可以直接点击后面的应用和桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
+
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.0.0/PulseMeter-1.0.0-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.0.0/PulseMeter-1.0.0-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+
+| 硬件总览 | AI 额度与任务 |
+|:---:|:---:|
+| <img src="docs/overview.png" width="340" alt="硬件总览示例"> | <img src="docs/ai-demo.png" width="340" alt="AI 额度与任务示例"> |
+
+*两张预览均使用模拟数据。*
+
+## 开始使用
+
+适用于 Windows 10 / 11 x64 和 .NET Framework 4.8。在 Windows 11 x64 上测试。安装版会为当前用户创建桌面和开始菜单快捷方式，免安装版解压后运行 `PulseMeter.exe`。两个版本任选一个即可。此版本未进行代码签名，Windows 可能提示未知发布者。
+
+| 想做什么 | 操作 |
+|---|---|
+| 看硬件负载 | 总览每秒采样，曲线显示最近 60 秒 |
+| 跟踪一个应用 | 点「应用」，按 CPU、GPU 或内存排序，点击一行查看详情 |
+| 固定窗口 | 拖动空白处调整位置，点击图钉置顶，再点「锁定」开启鼠标穿透 |
+| 恢复拖动 | 按 **Ctrl + Alt + L** 或单击系统托盘中的蓝绿曲线图标 |
+| 调整透明度 | 点「透明度」拖动滑块，再点一次收起 |
+| 切换页面 | 右击托盘图标，锁定时也可切换页面 |
+| 退出或卸载 | 右击托盘图标退出。安装版可在 Windows「已安装的应用」中卸载 |
+
+## 兼容性
+
+- CPU 温度依赖兼容的华硕 ATKACPI 接口。总览中的 GPU 利用率、温度、功耗和显存依赖 NVIDIA 驱动提供的 NVML，默认读取第一块 NVIDIA 显卡。无法取得读数时显示 `--`。
+- 应用页按进程名合并，内存显示私有工作集，GPU 取 Windows 性能计数器中该组最忙的引擎。各行数值不宜直接相加。
+- AI 页可选。GPT / Codex 额度需要正在运行且已登录的 Windows 商店版 ChatGPT 及兼容的 Codex 组件。Antigravity 额度需要单独安装并登录 [Google 官方命令行](https://antigravity.google/docs/cli/reference/)，支持 `agy usage --json`，默认路径为 `%LOCALAPPDATA%\agy\bin\agy.exe`。
+- 额度页每 5 分钟自动查询一次，也可手动刷新。百分比表示剩余额度，重置时间使用电脑本地时区。任务状态约每 6 秒刷新。Codex 和 Antigravity 依赖近期本地会话记录，可能遗漏长时间无更新的任务。Gemini 只识别部分前台界面信号，无法确认全部后台任务。客户端版本变化可能影响识别。
+
+## 数据与隐私
+
+硬件监控无需登录。每次启动后，首次进入 AI 页会先征求同意。启用后，程序通过本机命令行向对应服务查询额度，并读取本机相关的会话状态、标题、进度和 Gemini 窗口控件。不会向项目作者上传监控数据。屏幕共享或录屏时，请留意悬浮窗中的任务信息。
+
+本地显示偏好保存在 `%LOCALAPPDATA%\PulseMeter\v1`。免安装版也会写入此目录。卸载后可自行删除该目录以清除偏好。安装包不包含第三方客户端、驱动或账号数据。
+
+本仓库提供 Windows 二进制下载与使用说明。请使用 [Releases](https://github.com/kliar/PulseMeter/releases) 下的 MSI 或 portable ZIP。GitHub 自动生成的 Source code 压缩包只包含仓库中的文档和预览图。
