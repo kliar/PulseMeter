@@ -1,8 +1,8 @@
 # PulseMeter
 
-一个可以锁定在屏幕角落的 Windows 性能监控小窗。锁定时，鼠标可以直接点击后面的应用和桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
+一个可以锁定在屏幕角落的 Windows 性能监控小窗。锁定时，除 AI 页的「刷新额度」和三个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
 
-**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.1.0/PulseMeter-1.1.0-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.1.0/PulseMeter-1.1.0-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.2.1/PulseMeter-1.2.1-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.2.1/PulseMeter-1.2.1-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
 
 | 硬件总览 | 隐私设置 |
 |:---:|:---:|
@@ -23,6 +23,12 @@
 | 调整透明度 | 点「透明度」拖动滑块，再点一次收起 |
 | 切换页面 | 右击托盘图标，锁定时也可切换页面 |
 | 退出或卸载 | 右击托盘图标退出。安装版可在 Windows「已安装的应用」中卸载 |
+
+## AI 页快捷操作
+
+- 点击「桌面端任务」右侧的「刷新额度」即可更新已授权的额度。未授权时会先打开隐私设置。若从锁定状态进入，点击「返回并锁定」即可恢复锁定。
+- 点击每行右侧的「打开」可切换到已运行的 ChatGPT / Codex、Antigravity 或 Gemini，或尝试从默认安装位置启动。打开应用无需授权读取额度或任务。客户端可能自行联网。
+- 在顶部「设置」或托盘「快捷启动」中，可添加最多 6 个常用本地程序。只选择自己信任的 EXE。自定义程序路径保存在本机的 `%LOCALAPPDATA%\PulseMeter\v1\launchers.txt`。
 
 ## 隐私设置
 
