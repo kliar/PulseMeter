@@ -2,7 +2,7 @@
 
 在一个 Windows 桌面小窗里查看 CPU、GPU 和应用资源占用，按需查询 AI 额度、查看任务或打开常用程序。锁定时，除 AI 页的「刷新额度」和四个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
 
-**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.3.0/PulseMeter-1.3.0-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.3.0/PulseMeter-1.3.0-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.3.3/PulseMeter-1.3.3-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.3.3/PulseMeter-1.3.3-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
 
 | 硬件总览 | 隐私设置 |
 |:---:|:---:|
@@ -24,9 +24,9 @@
 | 切换页面 | 右击托盘图标，锁定时也可切换页面 |
 | 退出或卸载 | 右击托盘图标退出。安装版可在 Windows「已安装的应用」中卸载 |
 
-## 总览置顶应用
+## 在应用列表和总览中置顶
 
-1. 打开「应用」，点应用名称左侧的图钉。绿色图钉表示已置顶。窗口顶部的图钉用于让整个窗口保持在前面。
+1. 打开「应用」，点应用名称左侧的图钉。绿色图钉表示已置顶。置顶项按选择顺序固定在每一页顶部。翻页、滚动或切换 CPU、GPU、内存排序时，只有下方的普通应用会改变顺序。窗口顶部的图钉用于让整个窗口保持在前面。
 2. 切回「总览」，顶部按置顶顺序显示 CPU、GPU 和私有内存（MB）。点名称查看单独曲线，点绿色图钉取消置顶。锁定时先按 Ctrl + Alt + L 解锁。
 3. 最多置顶 6 个应用。程序按同名进程合并采样，退出后保留位置，重新运行时恢复显示。GPU 取最忙的引擎，数据不可用时显示 `--`。
 
