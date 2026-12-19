@@ -2,7 +2,7 @@
 
 在一个 Windows 桌面小窗里查看 CPU、GPU 和应用资源占用，按需查询 AI 额度、查看任务或打开常用程序。锁定时，除 AI 页的「刷新额度」和四个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
 
-**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.3.4/PulseMeter-1.3.4-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.3.4/PulseMeter-1.3.4-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.4.0/PulseMeter-1.4.0-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.4.0/PulseMeter-1.4.0-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
 
 | 硬件总览 | 隐私设置 |
 |:---:|:---:|
@@ -23,6 +23,15 @@
 | 调整透明度 | 点「透明度」拖动滑块，再点一次收起 |
 | 切换页面 | 右击托盘图标，锁定时也可切换页面 |
 | 退出或卸载 | 右击托盘图标退出。安装版可在 Windows「已安装的应用」中卸载 |
+
+## 客户端更新记录
+
+点小窗顶部「设置」或右击系统托盘图标，选择「客户端更新记录」。锁定时也可以通过托盘打开。选择 Codex / ChatGPT、Antigravity 或 Gemini 桌面端，再点左侧版本查看详情。
+
+- **检测时间**　监控台运行时每 10 秒检查本机安装版本，可点「立即检测」。Codex 显示 Windows 应用包版本，可能与客户端内部构建号不同。首次使用时会尝试从最近 30 天的 Windows 系统注册事件中补齐 Codex 版本。其余时间标明首次检测或发现变化，关机或退出期间的中间版本可能缺失。安装路径和注册表项不同可能导致无法检测。
+- **性能对比**　按版本汇总运行中可识别的客户端进程，比较各版本最近 30 次有效采样的均值。CPU 按整机逻辑处理器归一化，差值用百分点表示。内存为进程工作集之和，共享页可能重复计入。缺少历史样本时不估算，负载变化也会影响结果。
+- **官方公告**　「联网查摘要」需逐次确认。程序仅向选中的 [OpenAI](https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app)、[Antigravity](https://antigravity.google/docs/changelog/) 或 [Gemini](https://gemini.google/release-notes/) 官网请求固定的公开日志页，在本机按版本和关键词整理中文摘要，不提交本机版本或资源数据。部分条目只提供主题词。页面改版可能影响解析。同系列或近期公告不能证明本机版本包含某一改动。「查看原文」会打开默认浏览器。
+- **隐私**　默认本机记录，无自动联网。数据保存在 `%LOCALAPPDATA%\PulseMeter\v1\client-history.json`，每个客户端保留最近 30 条，暂停状态跨重启保留。清空记录后会暂停，再次开启从当前版本开始。查询公告与 AI 权限分开，纯离线模式下也需你主动确认才能联网查摘要。启动时不自动恢复查询。
 
 ## 在应用列表和总览中置顶
 
