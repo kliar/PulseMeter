@@ -2,7 +2,7 @@
 
 在一个 Windows 桌面小窗里查看 CPU、GPU 和应用资源占用，按需查询 AI 额度、查看任务或打开常用程序。锁定时，除 AI 页的「刷新额度」和四个「打开」按钮外，点击会穿透到后面的应用或桌面图标。想知道哪个应用占用高，点开「应用」，选中一行就可以持续查看。
 
-**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.3.3/PulseMeter-1.3.3-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.3.3/PulseMeter-1.3.3-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
+**[下载安装包（Windows x64）](https://github.com/kliar/PulseMeter/releases/download/v1.3.4/PulseMeter-1.3.4-x64.msi)**　·　[免安装 ZIP](https://github.com/kliar/PulseMeter/releases/download/v1.3.4/PulseMeter-1.3.4-portable-x64.zip)　·　[版本记录及校验值](https://github.com/kliar/PulseMeter/releases)
 
 | 硬件总览 | 隐私设置 |
 |:---:|:---:|
@@ -56,7 +56,7 @@
 - CPU 温度依赖兼容的华硕 ATKACPI 接口。总览中的 GPU 利用率、温度、功耗和显存依赖 NVIDIA 驱动提供的 NVML，默认读取第一块 NVIDIA 显卡。无法取得读数时显示 `--`。
 - 应用页按进程名合并，内存显示私有工作集，GPU 取 Windows 性能计数器中该组最忙的引擎。各行数值不宜直接相加。
 - AI 页可选。GPT / Codex 额度需要正在运行且已登录的 Windows 商店版 ChatGPT 及兼容的 Codex 组件。Antigravity 额度需要单独安装并登录 [Google 官方命令行](https://antigravity.google/docs/cli/reference/)，支持 `agy usage --json`，默认路径为 `%LOCALAPPDATA%\agy\bin\agy.exe`。
-- 授权后，AI 页每 5 分钟自动查询一次，也可手动刷新。百分比表示剩余额度，重置时间使用电脑本地时区。任务状态约每 6 秒刷新。Codex 和 Antigravity 依赖近期本地会话记录，可能遗漏长时间无更新的任务。Gemini 只识别部分前台界面信号，无法确认全部后台任务。客户端版本变化可能影响识别。
+- 授权后，AI 页每 5 分钟自动查询一次，也可手动刷新。百分比表示剩余额度。GPT / Codex 和 Antigravity 的 5 小时与每周额度分别显示「下次重置」和「剩余时间」。重置时间使用电脑本地时区，最后一分钟按秒倒计时。服务端未提供时间时显示「暂未提供」。在 AI 页保持授权时，程序会在到点后尝试刷新。任务状态约每 6 秒刷新。Codex 和 Antigravity 依赖近期本地会话记录，可能遗漏长时间无更新的任务。Gemini 只识别部分前台界面信号，无法确认全部后台任务。客户端版本变化可能影响识别。
 
 ## 数据与隐私
 
